@@ -1,0 +1,36 @@
+Welcome to the PyTher_1 wiki!
+
+
+4. Estabilidad Material de las Fases
+************************************
+************************************
+
+A temperatura y presión constantes una mezcla de composición z será estable termodinámicamente sólo si se encuentra en su estado o configuración de menor energía de Gibbs posible para tales condiciones. Por lo tanto, ninguna separación posible de una cantidad infinitesimal de una fase de composición w podrá disminuir aun mas la energía libre del sistema. Esto puede expresarse matemáticamente en lo que se conoce como la condición del plano tangente de Gibbs
+
+El punto cirtico para una mezcla es un punto limite en el que la curva de dos fases coexisten en una misma composición.  
+
+
+
+
+.. math:: \delta G = (\mu_i^v - \mu_i^l) \delta n_i
+
+
+.. math:: dG = dn \sum\limits_{j} {w_i(\mu_i(w) - \mu_i(z))} \geq 0
+
+
+.. math:: \sum\limits_{i=1}^{c} {w_i(\mu_i(w) - \mu_i(z))} \geq 0 
+
+.. math:: \sum_{i=1}^{3}x_{i}=x_{1}+x_{2}+x_{3} 
+
+
+
+.. math:: D_{i,T} = 2 \sum\limits_{j} {n_j \frac{\partial aij} {\partial T}} 
+
+
+ (\miu_i(w) - \miu_i(z)) > 0
+
+
+.. math:: \sigma G = ()
+
+
+Figura 1. Ecosistema científico de Python
